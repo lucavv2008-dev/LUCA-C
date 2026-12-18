@@ -14,7 +14,7 @@
 
 @font-face {
     font-family: MarkerFelt;
-    src: url("fonts/MarkerFelt.ttc") format("ttc");
+    src: url("fonts/MarkerFelt.woff") format("woff");
     font-weight: normal;
     font-style: normal;
 }
