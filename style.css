@@ -14,7 +14,7 @@
 
 @font-face {
     font-family: permanent-marker;
-    src: url("fonts/permanent-marker.ttf") format("truetype");
+    src: url("fonts/permanent-marker.woff") format("woff");
     font-weight: normal;
     font-style: normal;
 }
