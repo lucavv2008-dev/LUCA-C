@@ -1,5 +1,5 @@
 
-@import url('https://fonts.googleapis.com/css2?family=permanent+marker&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=MarkerFelt&display=swap');
 
 /* NO PERMISSION WEBSITE MAIN SHARED STYLESHEET*/
 
@@ -13,8 +13,8 @@
 }
 
 @font-face {
-    font-family: permanent-marker;
-    src: url("fonts/permanent-marker.woff") format("woff");
+    font-family: MarkerFelt;
+    src: url("fonts/MarkerFelt.ttc") format("ttc");
     font-weight: normal;
     font-style: normal;
 }
@@ -194,7 +194,7 @@ a {
     padding-right: 20px;
     white-space: nowrap;
     color: white;
-    font-family: 'permanent-marker', cursive;
+    font-family: 'MarkerFelt', cursive;
     font-size: 22px;
     font-weight: normal;
     letter-spacing: 3px;
@@ -251,7 +251,7 @@ a {
     min-height: 40px;
     padding-left: 48px;
     counter-increment: track;
-    font-family: 'permanent-marker', cursive;
+    font-family: 'MarkerFelt', cursive;
     font-size: 13px;
     letter-spacing: 1px;
 }
